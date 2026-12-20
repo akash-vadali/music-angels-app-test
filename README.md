@@ -2,6 +2,12 @@
 
 A local, bilingual React Native and Expo community app for [Music Angels Inc.](https://www.musicangelsinc.com/). It runs in a centered 430-point frame on desktop web and in Expo Go on iOS. It uses TypeScript, Expo SDK 58, React 19 and React Native 0.88.
 
+## GitHub Pages
+
+[Open the web demo](https://claudelarper66-cloud.github.io/music-angels-app-test/). Changes stay in the current browser. Use sample data only.
+
+The [Pages workflow](.github/workflows/pages.yml) checks and exports the app on pushes to `main`. In Settings → Pages, set the source to GitHub Actions. The workflow sets `PAGES_BASE_PATH` to the repository path for the web export. Local development uses the default Expo paths.
+
 ## Run the app
 
 Open a terminal in this directory. Dependencies are already installed in the working copy. For a fresh checkout, use a current Node.js LTS release and run `npm ci` first.

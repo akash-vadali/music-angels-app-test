@@ -4,7 +4,7 @@ A local, bilingual React Native and Expo community app for [Music Angels Inc.](h
 
 ## GitHub Pages
 
-[Open the web demo](https://claudelarper66-cloud.github.io/music-angels-app-test/). Changes stay in the current browser. Use sample data only.
+[Open the web demo](https://akash-vadali.github.io/music-angels-app-test/). Changes stay in the current browser. Use sample data only.
 
 The [Pages workflow](.github/workflows/pages.yml) checks and exports the app on pushes to `main`. In Settings → Pages, set the source to GitHub Actions. The workflow sets `PAGES_BASE_PATH` to the repository path for the web export. Local development uses the default Expo paths.
 

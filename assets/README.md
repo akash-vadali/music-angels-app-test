@@ -1,6 +1,6 @@
 # Music Angels demo artwork
 
-The violin illustration, portraits and recital photograph were generated for this prototype with the built-in OpenAI image generation tool. They depict fictional people and scenes. The winged note is an original vector mark in [Brand.tsx](../src/components/Brand.tsx). The app icon and favicon use the same mark.
+The violin illustration, portraits and recital photograph were generated for this prototype with the built-in OpenAI image generation tool. They depict fictional people and scenes. [logo.png](./logo.png) is the official Music Angels logo, shown in the header by [Brand.tsx](../src/components/Brand.tsx). The app icon uses the full logo and the favicon uses its note.
 
 These files ship with the app and work without an image service. The PNG illustration preserves transparency. The photos use JPEG compression. The avatar component displays a single cell of the contact sheet for each of nine members. Remaining members use initials.
 
